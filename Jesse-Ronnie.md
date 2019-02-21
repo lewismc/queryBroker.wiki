@@ -1,0 +1,1 @@
+Hey I am sorry I didn’t know you want to me because I don’t have any good friends that I want to be with you because you know that you’re not talking to me because you’re so very very mean to me and you don’t want to get to know me 
